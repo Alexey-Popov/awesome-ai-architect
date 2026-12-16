@@ -65,6 +65,7 @@ summary: "Learn AI engineering and architecture from Carnegie Mellon University 
 ### Free Courses
 - **[Hugging Face Courses](https://huggingface.co/learn)** - Self-paced lessons on transformers, LLMs, and AI tools (excellent for hands-on practice with modern AI frameworks)
 - **[ChatGPT Prompt Engineering (DeepLearning.AI)](https://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/)** - Master prompt engineering for building AI applications (essential skill for AI developers)
+- **[AIDAN Courses](https://aidan.agentcat.app/courses?lang=en)** - 15 free online and PDF course books (with free daily web practice and mock exams) covering AI Feature Development (LLM APIs, structured output, tool calling, streaming, caching), Building AI Agents (agent architecture, tools and MCP, context, memory, state, evaluation, observability, cost, safety), AI Security, and AI Cloud Operations.
 
 ### University Programs
 - **[Stanford CS224N](https://web.stanford.edu/class/cs224n/)** - Natural Language Processing with Deep Learning (advanced course for serious AI practitioners)
