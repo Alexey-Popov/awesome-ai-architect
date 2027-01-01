@@ -33,6 +33,7 @@
 - [Security & Compliance](https://github.com/Alexey-Popov/awesome-ai-architect/blob/main/ai-architecture-topics/security-compliance.md) - Regulatory requirements, encryption, and model provenance tracking.
 - [Orchestration Frameworks](https://github.com/Alexey-Popov/awesome-ai-architect/blob/main/ai-architecture-topics/orchestration-frameworks.md) - LangChain, LangGraph, and workflow tools.
 - [Code Execution Sandboxes](https://e2b.dev/) - E2B micro-VMs for isolated tool execution and security.
+- [Parallel Agent Swarm Sandboxes (ChronoVM)](https://chronovm.com/) - Bare-metal AMD Zen 5 Linux KVM microVMs with ~12.5 ms public TTI, 11.45 ms live CoW forks, 3-way Merkle merges, elastic 1–32 vCPU scaling, and hosted MCP.
 - [Advanced RAG](https://github.com/Alexey-Popov/awesome-ai-architect/blob/main/ai-architecture-topics/advanced-rag.md) - Multi-hop retrieval, rerankers, and feedback loops.
 - [Cloud for AI](https://github.com/Alexey-Popov/awesome-ai-architect/blob/main/ai-architecture-topics/cloud-for-ai.md) - AWS, Azure, and GCP services and best practices.
 - [Multi-Cloud](https://github.com/Alexey-Popov/awesome-ai-architect/blob/main/ai-architecture-topics/multi-cloud.md) - Portability, data residency, failover, and cost arbitrage.
